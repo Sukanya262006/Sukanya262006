@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420" role="img" aria-label="Illustration of a laptop showing a linked list, with a mug and a plant on the desk">
+  <circle cx="200" cy="200" r="186" fill="#dcebe3"/>
+  <g fill="none" stroke="#2f8f74" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M70 92l-16 16 16 16M100 92l16 16-16 16M302 62h22M313 51v22M338 128h14M345 121v14"/>
+  </g>
+  <rect x="82" y="150" width="236" height="160" rx="14" fill="#10241f"/>
+  <rect x="94" y="162" width="212" height="136" rx="6" fill="#1a3a32"/>
+  <g fill="none" stroke="#f2b544" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M154 206h18m-6-6 6 6-6 6M222 206h18m-6-6 6 6-6 6"/>
+  </g>
+  <g fill="#7fc8a9"><rect x="110" y="190" width="38" height="32" rx="6"/><rect x="178" y="190" width="38" height="32" rx="6"/></g>
+  <rect x="246" y="190" width="38" height="32" rx="6" fill="#f2b544"/>
+  <g stroke-width="6" stroke-linecap="round"><path d="M112 248h70" stroke="#f6f1e4"/><path d="M194 248h36" stroke="#e58a6b"/><path d="M126 268h54" stroke="#7fc8a9"/><path d="M192 268h70" stroke="#a9beb5"/></g>
+  <path d="M58 310h284l-16 24H74z" fill="#3d6458"/><path d="M168 310h64l-6 9h-52z" fill="#10241f"/>
+  <rect x="30" y="334" width="340" height="12" rx="6" fill="#b98a3a"/>
+  <path d="M330 292h34v36a6 6 0 0 1-6 6h-22a6 6 0 0 1-6-6z" fill="#e58a6b"/><path d="M364 300h6a9 9 0 0 1 0 20h-6" fill="none" stroke="#e58a6b" stroke-width="6"/>
+  <path d="M341 282c-6-8 6-12 0-20M354 282c-6-8 6-12 0-20" fill="none" stroke="#8fb0a3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M48 296c-20-10-22-34-14-46 14 10 18 28 14 46zM50 296c0-24 8-40 22-46 6 18-4 38-22 46z" fill="#2f8f74"/>
+  <path d="M30 296h40l-6 38H36z" fill="#f2b544"/>
+</svg>

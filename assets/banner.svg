@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" role="img" aria-labelledby="t d">
+  <title id="t">Sukanya Budhiraja</title>
+  <desc id="d">Computer science student building for the web, from database to browser.</desc>
+  <style>
+    .name { font: 700 80px Georgia, 'Times New Roman', serif; fill: #f6f1e4; letter-spacing: -1.5px }
+    .tag { font: 400 29px 'Segoe UI', -apple-system, Helvetica, Arial, sans-serif; fill: #b9cbc3 }
+  </style>
+  <rect width="1000" height="280" rx="16" fill="#10241f"/>
+  <text x="56" y="130" class="name">Sukanya Budhiraja</text>
+  <text x="58" y="186" class="tag">Computer science student building for the web,</text>
+  <text x="58" y="224" class="tag">from database to browser.</text>
+</svg>
